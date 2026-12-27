@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinematic Clip 01 — Golden Hour Wanderer</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: radial-gradient(1200px 600px at 70% -10%, #3a1f12 0%, #0a0d12 55%, #05070a 100%);
+    color: #f2e9df; font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    padding: 28px 16px;
+  }
+  .wrap { width: min(1120px, 100%); }
+  .kicker { letter-spacing: .32em; text-transform: uppercase; font-size: 12px; color: #e3a76a; margin: 0 0 10px; }
+  h1 { margin: 0 0 6px; font-size: clamp(26px, 4.4vw, 46px); font-weight: 700; letter-spacing: -0.02em; }
+  .sub { margin: 0 0 22px; color: #b6ada3; font-size: 15px; }
+  .player {
+    position: relative; border-radius: 18px; overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.08);
+    background: #000;
+  }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; align-items: center; }
+  .pill {
+    padding: 8px 14px; border-radius: 999px; font-size: 13px;
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); color: #d9cfc4;
+  }
+  .btn {
+    margin-left: auto; padding: 10px 20px; border-radius: 999px; text-decoration: none;
+    font-weight: 600; font-size: 14px; color: #1a0f07;
+    background: linear-gradient(135deg, #ffbd7a, #e8893f);
+    box-shadow: 0 10px 26px rgba(232,137,63,.35);
+  }
+  .btn:hover { filter: brightness(1.07); }
+  footer { margin-top: 18px; font-size: 12px; color: #7d766f; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="kicker">Cinematic Clip · 01</p>
+    <h1>Golden Hour Wanderer</h1>
+    <p class="sub">10-second cinematic shot — lone wanderer on a cliff, sunrise over misty mountains, anamorphic flare, film grain &amp; original score.</p>
+    <div class="player">
+      <video controls autoplay muted loop playsinline poster="poster.jpg">
+        <source src="cinematic-clip-01.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="meta">
+      <span class="pill">1920 × 1080</span>
+      <span class="pill">10 seconds</span>
+      <span class="pill">30 fps</span>
+      <span class="pill">Stereo sound</span>
+      <a class="btn" href="cinematic-clip-01.mp4" download>Download MP4</a>
+    </div>
+    <footer>Procedurally rendered frame-by-frame — made for Purav.</footer>
+  </main>
+</body>
+</html>
